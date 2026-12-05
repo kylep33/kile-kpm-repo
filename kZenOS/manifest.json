@@ -1,0 +1,10 @@
+{
+  "manifest_version": 2,
+  "id": "zenos",
+  "name": "zenos",
+  "author": "xZenLabs (packaged by kylep33)",
+  "description": "Installs the latest ZenOS release, a clean minimal UI for KOReader, straight from github.com/xZenLabs/zen-os. Needs wifi during install. ZenOS updates itself after that.",
+  "version": [1, 0, 0],
+  "dependencies": [],
+  "supported_platforms": null
+}
