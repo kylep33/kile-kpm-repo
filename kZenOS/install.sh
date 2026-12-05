@@ -3,8 +3,9 @@
 set -e
 URL=https://github.com/xZenLabs/zen-os/releases/latest/download/zenos.koplugin.zip
 PLUGINS=/mnt/us/koreader/plugins
-ZIP=/tmp/zenos.koplugin.zip
-STAGE=/tmp/zenos-stage
+# stage on /mnt/us, /tmp is a 32M tmpfs and zenos does not fit
+ZIP=$PLUGINS/.zenos.koplugin.zip
+STAGE=$PLUGINS/.zenos-stage
 [ -d "$PLUGINS" ] || { echo "KOReader not found at /mnt/us/koreader, install it first"; exit 1; }
 rm -rf "$ZIP" "$STAGE"
 # stock kindle CA certs are too old for github, koreader ships a current bundle
